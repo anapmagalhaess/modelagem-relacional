@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.logical.LogicalDesign>
+   <object objectType="Entity" objectID="88FF59F3-96EB-3D89-BE18-B831404BE33B" name="TB_CLIENTES" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="91E0FE38-91B0-13B0-6F6F-871E2AFA6CF2" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="65DA3B96-D207-CD99-0E06-DB64C0F07071" name="TB_PRODUTOS" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="91E0FE38-91B0-13B0-6F6F-871E2AFA6CF2" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Entity" objectID="115406AD-93EA-AE78-BB5B-E93A0613C8DD" name="TB_TELEFONES" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Entity" propertyParentId="91E0FE38-91B0-13B0-6F6F-871E2AFA6CF2" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Relation" objectID="3C1E57F3-62F0-A956-C889-2ED85EADBF44" name="Relation_7" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.logical.Relation" propertyParentId="91E0FE38-91B0-13B0-6F6F-871E2AFA6CF2" propertySourceId="88FF59F3-96EB-3D89-BE18-B831404BE33B" propertyTargetId="115406AD-93EA-AE78-BB5B-E93A0613C8DD"/>
+</oracle.dbtools.crest.model.design.logical.LogicalDesign>

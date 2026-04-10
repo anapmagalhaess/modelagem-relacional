@@ -1,0 +1,111 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="61F605CD-E5A0-518D-A934-A83318ABC42F" name="TB_TELEFONES">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>115406AD-93EA-AE78-BB5B-E93A0613C8DD</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="telefone_id" id="4C0F2A1A-38C9-A22B-36B9-36077D9AEA0E">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>31D8D7D0-5853-96B8-B181-2A633DC97073</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ddd" id="F7401918-55C9-35FD-9160-D1C6367B5716">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>DDBE255F-3E5B-AF27-A816-C1E094268F65</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero" id="D6A28AC1-6070-75B3-82CD-4882722A182B">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>8776D53A-83FA-FA3D-8A12-B8DD57F927D9</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="observacao" id="0D47024E-3CF0-9B8A-1F3B-F6AEC5D70E0A">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>269CFF3F-9FCA-07E1-6859-AEB33F62678E</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="TB_CLIENTES_cliente_id" id="44E04CBD-B5A1-5A0D-33E0-09DFDB18EEBE">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>E8FCCD65-C312-05D7-93BF-E88679C446C0</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="639342A1-6B28-FA23-6B83-1FFF399D0CBE" referredColumn="D281C182-DCD5-159B-1052-C29C8401B18A"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="2F73B67D-482A-7CEE-9271-1D81FA61E0C3" name="TB_TELEFONES_PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>104D4EEA-587F-E421-CE1D-C1F62A0E05AE</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="4C0F2A1A-38C9-A22B-36B9-36077D9AEA0E"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E1502425-F4BB-F4FC-A2EE-29C97D3D3B76" name="TB_TELEFONES_ddd_numero_UN">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>FA17A469-C076-312F-BD33-6D88CC4763D9</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="F7401918-55C9-35FD-9160-D1C6367B5716"/>
+<colUsage columnID="D6A28AC1-6070-75B3-82CD-4882722A182B"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E612F7A0-FCDD-1D76-3820-F1C6071FF721" name="TB_TELEFONES_TB_CLIENTES_FK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>3C1E57F3-62F0-A956-C889-2ED85EADBF44</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="44E04CBD-B5A1-5A0D-33E0-09DFDB18EEBE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

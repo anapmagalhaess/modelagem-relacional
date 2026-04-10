@@ -1,0 +1,169 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0B46E3D0-C448-72D5-BCDF-6668848F22D1" name="TB_CLIENTES">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>88FF59F3-96EB-3D89-BE18-B831404BE33B</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="cliente_id" id="D281C182-DCD5-159B-1052-C29C8401B18A">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>07050531-5371-4B19-5AF6-BE066D3BA976</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome" id="E5232FE0-9912-E2E0-598A-F9356A36EA55">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>F074320D-B220-5C33-89C4-753CF4F37574</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="logradouro" id="123DFAAF-BF37-6893-E9DF-9E5DFBA52B69">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>CE93DB74-CF69-32AF-F9D4-C3FFD522F87C</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="numero" id="5CCFC7C6-78BE-D73D-290F-A6097EEAA9A0">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>7E464A77-7041-5A45-436D-4BF9D7252145</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="complemento" id="6E3A6395-0807-A203-AC2D-A6934236D190">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>540C89BE-B355-E987-7622-CA3B95888EBC</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>10</dataTypeSize>
+<ownDataTypeParameters>10,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="bairro" id="A36AD1A4-9C73-4B5E-2EE5-0629C4A88343">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>C57E6C5A-39C7-0555-4819-E6DD3680E9AE</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cidade" id="6A642728-8059-6445-4369-64F97726347A">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>A949497D-6905-0716-95E3-622B94EFEF4A</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="uf" id="AE3638EF-D9CD-A380-5878-B6ABC3216AFA">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>97BF5B32-F070-3332-525C-8F75B94AAE64</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>2</dataTypeSize>
+<ownDataTypeParameters>2,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="cep" id="26F85477-36F5-8F19-632A-BF25E6753916">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>35F2BF17-1CE4-65F8-8682-84DF5097D846</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>8</dataTypeSize>
+<ownDataTypeParameters>8,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_cadastro" id="B6FFC973-2FB5-2811-BCC4-E32145B44F40">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>033EA8D6-1414-4CE8-DEEA-35F0C33485AB</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="situacao_cliente" id="F38B62EF-41B5-7AE8-FB69-D93D35993D3F">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>C82B5123-9754-AAB0-36D0-BEB5F273764E</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="valor_limite_compras" id="AAD9DF23-1E9D-ABC4-1460-3DFEB6D4963A">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>18901485-67CC-8096-7633-DA187335CAD6</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,6,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="9D249183-3505-A65D-B42C-0FA83B23A7EC" name="TB_CLIENTES_PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>613472BA-9C05-E0B3-698B-0E099B5B73B0</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D281C182-DCD5-159B-1052-C29C8401B18A"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

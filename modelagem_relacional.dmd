@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="modelagem_relacional" id="8C7E0483-6B7D-D567-400A-9E7E9C561C74" version="3.5">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 11:05:02 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>8C7E0483-6B7D-D567-400A-9E7E9C561C74</designId>
+</OSDM_Design>

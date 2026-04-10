@@ -1,0 +1,7 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<oracle.dbtools.crest.model.design.relational.RelationalDesign>
+   <object objectType="Table" objectID="0B46E3D0-C448-72D5-BCDF-6668848F22D1" name="TB_CLIENTES" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="EDEE660C-1460-BA26-30FC-812029F31FCA" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Table" objectID="2E2C7E01-A4AC-3AC9-1E67-F052E601FFD4" name="TB_PRODUTOS" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="EDEE660C-1460-BA26-30FC-812029F31FCA" propertySourceId="" propertyTargetId=""/>
+   <object objectType="Table" objectID="61F605CD-E5A0-518D-A934-A83318ABC42F" name="TB_TELEFONES" seqName="seg_0" propertyClassName="oracle.dbtools.crest.model.design.relational.Table" propertyParentId="EDEE660C-1460-BA26-30FC-812029F31FCA" propertySourceId="" propertyTargetId=""/>
+   <object objectType="FKIndexAssociation" objectID="639342A1-6B28-FA23-6B83-1FFF399D0CBE" name="TB_TELEFONES_TB_CLIENTES_FK" seqName="seg_0" containerID="61F605CD-E5A0-518D-A934-A83318ABC42F" refContainerID="0B46E3D0-C448-72D5-BCDF-6668848F22D1" propertyClassName="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" propertyParentId="EDEE660C-1460-BA26-30FC-812029F31FCA" propertySourceId="0B46E3D0-C448-72D5-BCDF-6668848F22D1" propertyTargetId="61F605CD-E5A0-518D-A934-A83318ABC42F"/>
+</oracle.dbtools.crest.model.design.relational.RelationalDesign>

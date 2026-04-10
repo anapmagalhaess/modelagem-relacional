@@ -1,0 +1,159 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="65DA3B96-D207-CD99-0E06-DB64C0F07071" name="TB_PRODUTOS">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:13:53 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="produto_id" id="3AB49489-B32B-B841-B4BD-E3D9CC223123">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:14:22 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nome" id="1584BB2B-725A-E653-C0D0-5BBC8655867C">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:15:05 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="quantidade_estoque" id="F5EB7F8C-7B4D-372A-34D8-459B1B0B3B41">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:15:35 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="endereco_deposito" id="9654DDAF-CF07-139D-0F70-0FBFF9BB21B5">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:16:50 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="gaveta" id="1305AA07-DEAF-6FEE-DCD9-7A0EAFB30D30">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:20:30 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="modulo" id="0F7A831F-7FAF-3F3C-CE42-30604B785437">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:21:22 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="prateleira" id="133B1D54-F8D3-3C59-0F0B-CCCA4211B61C">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:21:30 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="situacao_produto" id="5D8F1124-E2CF-1587-4C38-C9F9AEBE2376">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:21:43 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="preco" id="8D042E0E-4DEF-E318-8940-D2FEBE507F4A">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:22:01 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+</Attribute>
+<Attribute name="data_alteracao_preco" id="ED1153E3-FB89-28AF-49D0-478701C87A11">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:22:50 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="B60E8B3D-4EE2-0695-F5E8-640AEB25A022" name="TB_PRODUTOS PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:14:40 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>3AB49489-B32B-B841-B4BD-E3D9CC223123</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

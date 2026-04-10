@@ -1,0 +1,141 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="2E2C7E01-A4AC-3AC9-1E67-F052E601FFD4" name="TB_PRODUTOS">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>65DA3B96-D207-CD99-0E06-DB64C0F07071</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="produto_id" id="462C0BFD-6F87-BB15-55EC-F21E0E48E753">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>3AB49489-B32B-B841-B4BD-E3D9CC223123</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nome" id="C5829380-DEFE-5C5F-5908-CDDB0045E01F">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>1584BB2B-725A-E653-C0D0-5BBC8655867C</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>15</dataTypeSize>
+<ownDataTypeParameters>15,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="quantidade_estoque" id="94432FD5-546F-23F0-4E73-62C24CD16321">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>F5EB7F8C-7B4D-372A-34D8-459B1B0B3B41</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="endereco_deposito" id="04671795-2050-685D-F84B-DAD87DEABEF0">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>9654DDAF-CF07-139D-0F70-0FBFF9BB21B5</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="gaveta" id="E265B093-548C-F2C8-B36F-E3BBAFC25B60">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>1305AA07-DEAF-6FEE-DCD9-7A0EAFB30D30</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="modulo" id="49C7F7F0-F008-9979-2B7D-3D512F4B24D6">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>0F7A831F-7FAF-3F3C-CE42-30604B785437</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="prateleira" id="D7A90E46-0489-8399-D9E3-5051DC314207">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>133B1D54-F8D3-3C59-0F0B-CCCA4211B61C</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="situacao_produto" id="FB82F0F0-92B2-0093-F2E1-D7E4BBB7481E">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>5D8F1124-E2CF-1587-4C38-C9F9AEBE2376</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="preco" id="13553B38-8B64-4D59-48D9-DCC877686996">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>8D042E0E-4DEF-E318-8940-D2FEBE507F4A</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>5</dataTypePrecision>
+<dataTypeScale>2</dataTypeScale>
+<ownDataTypeParameters>,5,2</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="data_alteracao_preco" id="D947E90A-D853-CABA-8F24-49FA05E2E233">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>ED1153E3-FB89-28AF-49D0-478701C87A11</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A410E6A9-5FBA-6859-5C31-8E05C03A741A" name="TB_PRODUTOS_PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:26:49 UTC</createdTime>
+<generatorID>B60E8B3D-4EE2-0695-F5E8-640AEB25A022</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="462C0BFD-6F87-BB15-55EC-F21E0E48E753"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="115406AD-93EA-AE78-BB5B-E93A0613C8DD" name="TB_TELEFONES">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 11:08:55 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="telefone_id" id="31D8D7D0-5853-96B8-B181-2A633DC97073">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 11:31:26 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="ddd" id="DDBE255F-3E5B-AF27-A816-C1E094268F65">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 11:20:32 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="numero" id="8776D53A-83FA-FA3D-8A12-B8DD57F927D9">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 11:20:35 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="observacao" id="269CFF3F-9FCA-07E1-6859-AEB33F62678E">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 11:20:38 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>20</dataTypeSize>
+<ownDataTypeParameters>20,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="cliente_id" id="E8FCCD65-C312-05D7-93BF-E88679C446C0">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 12:06:17 UTC</createdTime>
+<generatorID>3C1E57F3-62F0-A956-C889-2ED85EADBF44</generatorID>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<referedAttribute>07050531-5371-4B19-5AF6-BE066D3BA976</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT011</logicalDatatype>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="104D4EEA-587F-E421-CE1D-C1F62A0E05AE" name="TELEFONE PK">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 11:26:03 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>31D8D7D0-5853-96B8-B181-2A633DC97073</attributeRef>
+</usedAttributes>
+</identifier>
+<identifier id="FA17A469-C076-312F-BD33-6D88CC4763D9" name="TB_TELEFONES_DDD_NUMERO_UN">
+<createdBy>labsfiap</createdBy>
+<createdTime>2026-04-10 11:33:28 UTC</createdTime>
+<ownerDesignName>modelagem_relacional</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="EDEE660C-1460-BA26-30FC-812029F31FCA" value="false"/>
+</engineerTo>
+<newElementsIDs>DDBE255F-3E5B-AF27-A816-C1E094268F65,8776D53A-83FA-FA3D-8A12-B8DD57F927D9</newElementsIDs>
+<usedAttributes>
+<attributeRef>DDBE255F-3E5B-AF27-A816-C1E094268F65</attributeRef>
+<attributeRef>8776D53A-83FA-FA3D-8A12-B8DD57F927D9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>
